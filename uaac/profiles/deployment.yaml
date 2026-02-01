@@ -1,0 +1,12 @@
+deployment:
+  runtime: container
+  provider: local
+  compute: docker
+  api_gateway: none
+  database:
+    type: sqlite
+    managed: false
+  frontend:
+    hosting: local
+  environments:
+    - dev

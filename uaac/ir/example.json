@@ -1,0 +1,33 @@
+{
+  "version": "1.0",
+  "capabilities": [
+    {
+      "name": "App.window",
+      "source": "assign:window"
+    }
+  ],
+  "entities": [],
+  "events": [],
+  "ui": [
+    {
+      "name": "window",
+      "source": "App.window",
+      "elements": []
+    }
+  ],
+  "sources": {
+    "dsl": {
+      "statements": [
+        {
+          "kind": "assign",
+          "target": "window",
+          "call": {
+            "path": "App.window",
+            "args": [],
+            "keywords": {}
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+architecture:
+  style: layered
+  api: rest
+  backend:
+    language: python
+    framework: fastapi
+  frontend:
+    style: declarative
+    renderer: react
+  data_access:
+    pattern: repository
+  events:
+    model: domain_events
